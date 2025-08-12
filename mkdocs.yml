@@ -1,0 +1,15 @@
+site_name: Project Docs
+site_description: Unified docs site for mixed-language repos (JS/TS, Python, C/C++/Java via Doxygen).
+theme:
+  name: material
+nav:
+  - Home: index.md
+markdown_extensions:
+  - toc:
+      permalink: true
+  - admonition
+  - codehilite
+  - footnotes
+  - tables
+  - attr_list
+plugins: []
